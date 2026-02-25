@@ -47,7 +47,6 @@ JAVA_HOME → Directorio de instalación del JDK 17
 
 M2_HOME → Directorio de instalación de Maven
 
-Además, asegúrate de que las carpetas bin de Java y Maven estén agregadas al Path del sistema operativo.
 ---
 ## 2. Estructura del Proyecto
 
